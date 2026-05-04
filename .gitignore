@@ -18,5 +18,3 @@ $RECYCLE.BIN/
 # VS Code / IDEs
 .vscode/
 .idea/
-
-# Custom local sounds if any that shouldn't be committed? (Assuming all in Sounds/ are meant to be committed for now, but keeping it simple)
