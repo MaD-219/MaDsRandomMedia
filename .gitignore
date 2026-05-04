@@ -1,0 +1,22 @@
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Mac OS X hidden files
+.DS_Store
+
+# WoW Addon specific ignores
+*.bak
+*.old
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# Custom local sounds if any that shouldn't be committed? (Assuming all in Sounds/ are meant to be committed for now, but keeping it simple)

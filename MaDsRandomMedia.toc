@@ -1,0 +1,9 @@
+## Interface: 120005
+## Title: MaDsRandomMedia
+## Notes: Provides a randomized sound option via LibSharedMedia-3.0 for other addons.
+## Author: MaD
+## Version: 1.0.0
+## OptionalDeps: LibStub, LibSharedMedia-3.0
+
+embeds.xml
+MaDsRandomMedia.lua
